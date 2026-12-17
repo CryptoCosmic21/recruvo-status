@@ -1,7 +1,7 @@
 url: https://recruvo.gr/api/story-card/business/00000000-0000-0000-0000-000000000000
-status: down
-code: 502
-responseTime: 15160
-lastUpdated: 2026-12-17T10:09:42.939Z
+status: up
+code: 200
+responseTime: 423
+lastUpdated: 2026-12-17T16:28:08.385Z
 startTime: 2026-09-09T20:47:36.423Z
 generator: Upptime <https://github.com/upptime/upptime>
