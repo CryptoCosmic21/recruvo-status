@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/recruvo.gr.ico",
     "slug": "recruvo-gr",
     "status": "up",
-    "uptime": "99.76%",
+    "uptime": "99.77%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.13%",
-    "uptimeYear": "99.76%",
+    "uptimeYear": "99.77%",
     "time": 855,
-    "timeDay": 720,
-    "timeWeek": 744,
-    "timeMonth": 1154,
+    "timeDay": 809,
+    "timeWeek": 760,
+    "timeMonth": 1144,
     "timeYear": 855,
     "dailyMinutesDown": {
       "2026-12-17": 380
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.13%",
     "uptimeYear": "99.77%",
-    "time": 431,
-    "timeDay": 328,
-    "timeWeek": 303,
-    "timeMonth": 745,
-    "timeYear": 431,
+    "time": 430,
+    "timeDay": 339,
+    "timeWeek": 304,
+    "timeMonth": 733,
+    "timeYear": 430,
     "dailyMinutesDown": {
       "2026-12-17": 379
     }
@@ -50,11 +50,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.14%",
     "uptimeYear": "99.77%",
-    "time": 524,
-    "timeDay": 287,
-    "timeWeek": 368,
-    "timeMonth": 808,
-    "timeYear": 524,
+    "time": 523,
+    "timeDay": 359,
+    "timeWeek": 345,
+    "timeMonth": 795,
+    "timeYear": 523,
     "dailyMinutesDown": {
       "2026-12-17": 378
     }
